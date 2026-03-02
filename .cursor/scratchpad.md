@@ -45,7 +45,19 @@ Creados 9 componentes Astro reutilizables:
 - ✅ Sin JavaScript en el frontend (mejor rendimiento)
 - ✅ Configurado para GitHub Pages
 
-## 🚀 Próximos Pasos
-- Hacer build y verificar output
-- Commit y push a GitHub
-- Configurar GitHub Pages en el repositorio
+## ✅ Deployment
+- Build exitoso - sitio generado en `/docs`
+- Commit realizado con mensaje descriptivo
+- Push exitoso a rama `main`
+- Listo para activar GitHub Pages (Settings > Pages > Source: main branch, /docs folder)
+
+## 📊 Estadísticas del Proyecto
+- 9 componentes Astro reutilizables
+- 1 página index completa
+- 1 archivo CSS global con variables
+- 100% responsivo
+- SEO optimizado
+- Sin JavaScript en el cliente (mejor performance)
+
+## 🌐 URL del sitio (una vez configurado GitHub Pages)
+https://mbarriosRojas.github.io/medic-online/
