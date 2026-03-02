@@ -1,0 +1,140 @@
+---
+---
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Tu Salud al Alcance de un Click</h1>
+        <p class="hero-subtitle">
+          Consultas médicas profesionales desde la comodidad de tu hogar. Atención 24/7 con especialistas certificados.
+        </p>
+        <div class="hero-actions">
+          <a href="#registro" class="btn btn-primary btn-large">Comenzar Ahora</a>
+          <a href="#como-funciona" class="btn btn-outline btn-large">Ver Cómo Funciona</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>50,000+</strong>
+            <span>Pacientes Atendidos</span>
+          </div>
+          <div class="stat">
+            <strong>200+</strong>
+            <span>Médicos Certificados</span>
+          </div>
+          <div class="stat">
+            <strong>24/7</strong>
+            <span>Disponibilidad</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-placeholder">
+          <svg width="100%" height="100%" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="600" height="500" rx="16" fill="#f0f7ff"/>
+            <circle cx="300" cy="180" r="80" fill="#0066cc" opacity="0.1"/>
+            <rect x="200" y="280" width="200" height="150" rx="8" fill="#0066cc" opacity="0.2"/>
+            <path d="M300 140L300 220M260 180L340 180" stroke="#0066cc" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    padding: var(--spacing-xl) 0;
+    background: linear-gradient(135deg, #f0f7ff 0%, #ffffff 100%);
+  }
+
+  .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+    align-items: center;
+  }
+
+  .hero-text {
+    max-width: 600px;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    margin-bottom: var(--spacing-md);
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+    flex-wrap: wrap;
+  }
+
+  .btn-large {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: 1.125rem;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+
+  .stat strong {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+  }
+
+  .stat span {
+    font-size: 0.875rem;
+    color: var(--color-text-light);
+  }
+
+  .hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .image-placeholder {
+    width: 100%;
+    max-width: 600px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow-lg);
+  }
+
+  @media (max-width: 768px) {
+    .hero-content {
+      grid-template-columns: 1fr;
+      gap: var(--spacing-md);
+    }
+
+    .hero-image {
+      order: -1;
+    }
+
+    .hero-stats {
+      grid-template-columns: 1fr;
+      gap: var(--spacing-sm);
+    }
+
+    .hero-actions {
+      flex-direction: column;
+    }
+
+    .btn-large {
+      width: 100%;
+    }
+  }
+</style>

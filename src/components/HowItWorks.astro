@@ -1,0 +1,118 @@
+---
+---
+
+<section id="como-funciona" class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Cómo Funciona</h2>
+      <p>Solo 3 pasos para recibir atención médica profesional</p>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Regístrate</h3>
+          <p>Crea tu cuenta gratuita en menos de 2 minutos. Solo necesitas tu correo electrónico.</p>
+        </div>
+      </article>
+
+      <div class="step-arrow">→</div>
+
+      <article class="step-card">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Selecciona un Médico</h3>
+          <p>Elige entre nuestros especialistas disponibles según tu necesidad y horario.</p>
+        </div>
+      </article>
+
+      <div class="step-arrow">→</div>
+
+      <article class="step-card">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Consulta Online</h3>
+          <p>Conéctate por videollamada y recibe atención profesional desde tu hogar.</p>
+        </div>
+      </article>
+    </div>
+    <div class="cta-container text-center">
+      <a href="#registro" class="btn btn-primary btn-large">Comenzar Ahora</a>
+      <p class="cta-note">Primera consulta con 50% de descuento</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .steps-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr;
+    gap: var(--spacing-md);
+    align-items: center;
+    margin: var(--spacing-lg) 0;
+  }
+
+  .step-card {
+    background-color: var(--color-light);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    text-align: center;
+    transition: var(--transition);
+    border: 2px solid transparent;
+  }
+
+  .step-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--box-shadow);
+  }
+
+  .step-number {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 auto var(--spacing-sm);
+  }
+
+  .step-content h3 {
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .step-arrow {
+    font-size: 2rem;
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+
+  .cta-container {
+    margin-top: var(--spacing-lg);
+  }
+
+  .cta-note {
+    margin-top: var(--spacing-sm);
+    color: var(--color-secondary);
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .steps-grid {
+      grid-template-columns: 1fr;
+      gap: var(--spacing-sm);
+    }
+
+    .step-arrow {
+      display: none;
+    }
+
+    .btn-large {
+      width: 100%;
+    }
+  }
+</style>

@@ -1,0 +1,77 @@
+---
+---
+
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content">
+      <h2>¿Listo para Comenzar?</h2>
+      <p>Únete a miles de pacientes que ya mejoraron su experiencia médica</p>
+      <div class="cta-actions">
+        <a href="#registro" class="btn btn-secondary btn-large">Crear Cuenta Gratis</a>
+        <a href="#contacto" class="btn btn-outline-white btn-large">Hablar con un Asesor</a>
+      </div>
+      <p class="cta-guarantee">✓ Sin compromiso · ✓ Cancela cuando quieras · ✓ Primera consulta con descuento</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cta-section {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    padding: var(--spacing-xl) 0;
+    color: var(--color-white);
+  }
+
+  .cta-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .cta-content h2 {
+    color: var(--color-white);
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .cta-content > p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .cta-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: center;
+    margin-bottom: var(--spacing-md);
+    flex-wrap: wrap;
+  }
+
+  .btn-outline-white {
+    background-color: transparent;
+    color: var(--color-white);
+    border: 2px solid var(--color-white);
+  }
+
+  .btn-outline-white:hover {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+  }
+
+  .cta-guarantee {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.875rem;
+    margin-top: var(--spacing-md);
+  }
+
+  @media (max-width: 768px) {
+    .cta-actions {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .btn-large {
+      width: 100%;
+    }
+  }
+</style>

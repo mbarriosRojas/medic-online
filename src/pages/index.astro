@@ -1,0 +1,50 @@
+---
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Services from '../components/Services.astro';
+import Benefits from '../components/Benefits.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import Testimonials from '../components/Testimonials.astro';
+import CTA from '../components/CTA.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href={import.meta.env.BASE_URL + "favicon.svg"} />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content="Médico Online - Tu salud al alcance de un click. Consultas médicas profesionales 24/7 desde la comodidad de tu hogar. Telemedicina y bienestar integral." />
+		<meta name="keywords" content="telemedicina, consulta médica online, médico online, salud digital, consulta virtual, atención médica 24/7" />
+		<meta name="author" content="Médico Online" />
+		
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Médico Online - Telemedicina Profesional 24/7" />
+		<meta property="og:description" content="Consultas médicas profesionales desde la comodidad de tu hogar. Atención 24/7 con especialistas certificados." />
+		
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Médico Online - Telemedicina Profesional 24/7" />
+		<meta name="twitter:description" content="Consultas médicas profesionales desde la comodidad de tu hogar. Atención 24/7 con especialistas certificados." />
+		
+		<title>Médico Online - Tu Salud al Alcance de un Click | Telemedicina 24/7</title>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<Hero />
+			<Services />
+			<Benefits />
+			<HowItWorks />
+			<Testimonials />
+			<CTA />
+			<Contact />
+		</main>
+		<Footer />
+	</body>
+</html>

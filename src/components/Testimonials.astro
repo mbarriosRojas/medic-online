@@ -1,0 +1,181 @@
+---
+---
+
+<section id="testimonios" class="section section-alt">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Lo Que Dicen Nuestros Pacientes</h2>
+      <p>Miles de personas ya confían en nosotros</p>
+    </div>
+    <div class="testimonials-grid grid grid-3">
+      <article class="testimonial-card">
+        <div class="rating">
+          ★★★★★
+        </div>
+        <p class="testimonial-text">
+          "Increíble servicio. Pude consultar con un especialista en menos de 15 minutos. Muy recomendado."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MC</div>
+          <div class="author-info">
+            <strong>María Contreras</strong>
+            <span>Paciente desde 2024</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="rating">
+          ★★★★★
+        </div>
+        <p class="testimonial-text">
+          "Me ahorro horas de traslado y sala de espera. Los médicos son muy profesionales y atentos."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JR</div>
+          <div class="author-info">
+            <strong>Juan Rodríguez</strong>
+            <span>Paciente desde 2023</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="rating">
+          ★★★★★
+        </div>
+        <p class="testimonial-text">
+          "Excelente atención, especialmente para consultas con mis hijos. Muy conveniente y seguro."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AP</div>
+          <div class="author-info">
+            <strong>Ana Pérez</strong>
+            <span>Paciente desde 2024</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="rating">
+          ★★★★★
+        </div>
+        <p class="testimonial-text">
+          "La app es muy fácil de usar y el seguimiento médico es excelente. No vuelvo a salas de espera."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">CF</div>
+          <div class="author-info">
+            <strong>Carlos Fernández</strong>
+            <span>Paciente desde 2025</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="rating">
+          ★★★★★
+        </div>
+        <p class="testimonial-text">
+          "Perfecto para personas con poco tiempo. La calidad de atención es igual que en presencial."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">LS</div>
+          <div class="author-info">
+            <strong>Laura Sánchez</strong>
+            <span>Paciente desde 2024</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="rating">
+          ★★★★★
+        </div>
+        <p class="testimonial-text">
+          "Me encanta poder revisar mi historial médico completo en cualquier momento. Muy útil."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">DM</div>
+          <div class="author-info">
+            <strong>Diego Martínez</strong>
+            <span>Paciente desde 2023</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .testimonials-grid {
+    margin-top: var(--spacing-lg);
+  }
+
+  .testimonial-card {
+    background-color: var(--color-white);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+
+  .rating {
+    color: #ffcc00;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+  }
+
+  .testimonial-text {
+    flex-grow: 1;
+    font-style: italic;
+    color: var(--color-text);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .author-avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.125rem;
+  }
+
+  .author-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .author-info strong {
+    color: var(--color-dark);
+    font-size: 1rem;
+  }
+
+  .author-info span {
+    color: var(--color-text-light);
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: 768px) {
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

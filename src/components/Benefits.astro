@@ -1,0 +1,108 @@
+---
+---
+
+<section id="beneficios" class="section section-alt">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>¿Por Qué Elegir Médico Online?</h2>
+      <p>Transformamos la experiencia de atención médica</p>
+    </div>
+    <div class="benefits-grid grid grid-2">
+      <div class="benefit-item">
+        <div class="benefit-icon">✓</div>
+        <div class="benefit-content">
+          <h3>Ahorra Tiempo</h3>
+          <p>Sin traslados ni salas de espera. Consulta desde donde estés en minutos.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">✓</div>
+        <div class="benefit-content">
+          <h3>Médicos Certificados</h3>
+          <p>Todos nuestros profesionales están certificados y colegiados.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">✓</div>
+        <div class="benefit-content">
+          <h3>Precios Transparentes</h3>
+          <p>Sin sorpresas. Conoce el costo exacto antes de cada consulta.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">✓</div>
+        <div class="benefit-content">
+          <h3>Historial Médico Digital</h3>
+          <p>Accede a tu historial completo en cualquier momento y lugar.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">✓</div>
+        <div class="benefit-content">
+          <h3>Privacidad Garantizada</h3>
+          <p>Cumplimos con todas las normativas de protección de datos médicos.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">✓</div>
+        <div class="benefit-content">
+          <h3>Multiplataforma</h3>
+          <p>Disponible en web, iOS y Android. Tu salud siempre contigo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .benefits-grid {
+    margin-top: var(--spacing-lg);
+  }
+
+  .benefit-item {
+    display: flex;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+    background-color: var(--color-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+  }
+
+  .benefit-item:hover {
+    transform: translateX(8px);
+  }
+
+  .benefit-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .benefit-content h3 {
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .benefit-content p {
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    .benefits-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
